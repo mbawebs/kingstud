@@ -3,251 +3,176 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>KING — Supreme Serrano Bully Camp LLC</title>
-  <meta name="description" content="KING — The One And Only World Famous King. Exotic Bully stud page for Supreme Serrano Bully Camp LLC." />
-  <meta name="theme-color" content="#3e0b12" />
+  <title>KING | Supreme Serrano Bully Camp LLC</title>
+  <meta name="description" content="KING — Supreme Serrano Bully Camp LLC stud page." />
+  <meta name="theme-color" content="#0a0a0a" />
   <style>
     :root{
-      --bg:#070707;
-      --bg-soft:#111111;
-      --card:#131313;
-      --text:#f6f1e7;
-      --muted:#c9b9a0;
-      --wine:#6f0f22;
-      --wine-2:#3e0b12;
-      --gold:#d2a03b;
-      --gold-soft:#f0d18a;
-      --line:rgba(210,160,59,.28);
-      --shadow:0 18px 40px rgba(0,0,0,.45);
-      --radius:22px;
+      --bg:#060606;
+      --panel:#101010;
+      --text:#f5f0e8;
+      --muted:#cdbca6;
+      --gold:#d3a33e;
+      --gold-soft:#f1d99d;
+      --red:#8f1e2f;
+      --red-dark:#4d101a;
+      --shadow:0 20px 45px rgba(0,0,0,.38);
+      --max:760px;
     }
     *{box-sizing:border-box}
     html{scroll-behavior:smooth}
-    body{
-      margin:0;
-      background:
-        radial-gradient(circle at top, rgba(111,15,34,.24), transparent 34%),
-        linear-gradient(180deg, #0a0a0a 0%, #050505 100%);
-      color:var(--text);
-      font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      line-height:1.55;
-    }
-    img{max-width:100%;display:block}
+    body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--text);background:radial-gradient(circle at top, rgba(143,30,47,.22), transparent 30%),linear-gradient(180deg,#0b0b0b 0%,#050505 100%)}
+    img{display:block;max-width:100%}
     a{text-decoration:none;color:inherit}
-    .wrap{width:min(100%, 720px);margin:0 auto;padding:0 16px 36px}
-    .topbar{
-      position:sticky;top:0;z-index:20;
-      backdrop-filter: blur(12px);
-      background:rgba(7,7,7,.8);
-      border-bottom:1px solid rgba(210,160,59,.18);
-    }
-    .topbar-inner{
-      width:min(100%,720px);margin:0 auto;padding:12px 16px;
-      display:flex;align-items:center;justify-content:space-between;gap:12px;
-    }
-    .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
-    .brand-crown{
-      width:34px;height:34px;border-radius:12px;
-      display:grid;place-items:center;
-      background:linear-gradient(180deg,var(--gold),#9b6c1f);
-      color:#1b0e01;box-shadow:var(--shadow);
-    }
-    .insta-btn,.cta-btn,.outline-btn{
-      display:inline-flex;align-items:center;justify-content:center;gap:10px;
-      min-height:48px;padding:0 20px;border-radius:999px;font-weight:800;letter-spacing:.02em;
-      transition:transform .2s ease, box-shadow .2s ease, background .2s ease;
-    }
-    .insta-btn,.cta-btn{
-      background:linear-gradient(180deg,#8b1830,#57101d);
-      color:#fff;box-shadow:0 10px 22px rgba(111,15,34,.35), inset 0 1px 0 rgba(255,255,255,.08);
-      border:1px solid rgba(255,255,255,.06);
-    }
-    .outline-btn{
-      color:var(--gold-soft);border:1px solid var(--line);background:rgba(255,255,255,.02);
-    }
-    .hero{
-      padding:22px 0 12px;
-    }
-    .panel{
-      background:linear-gradient(180deg, rgba(21,21,21,.96), rgba(10,10,10,.96));
-      border:1px solid rgba(210,160,59,.14);
-      border-radius:var(--radius);
-      box-shadow:var(--shadow);
-      overflow:hidden;
-    }
-    .hero-visual{position:relative}
-    .hero-visual::after{
-      content:"";position:absolute;inset:auto 0 0 0;height:48%;
-      background:linear-gradient(180deg, transparent, rgba(7,7,7,.98));
-    }
-    .hero-badge{
-      position:absolute;left:16px;top:16px;z-index:2;
-      background:rgba(0,0,0,.55);border:1px solid rgba(210,160,59,.28);
-      color:var(--gold-soft);padding:8px 12px;border-radius:999px;
-      font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
-    }
-    .hero-copy{padding:18px 18px 22px;margin-top:-18px;position:relative;z-index:2}
-    .eyebrow{color:var(--gold-soft);font-size:.78rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
-    h1,h2,h3,p{margin:0}
-    h1{font-size:clamp(2.1rem,7vw,3.5rem);line-height:.95;font-weight:1000;letter-spacing:.02em;text-transform:uppercase}
-    .hero-sub{margin-top:10px;font-size:1rem;color:#eadbc2;font-weight:700}
-    .hero-meta{display:grid;gap:10px;margin-top:16px;color:#dac8b0}
+    .shell{width:min(100%,var(--max));margin:0 auto;padding:0 16px 40px}
+    .nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(16px);background:rgba(6,6,6,.85);border-bottom:1px solid rgba(255,255,255,.06)}
+    .nav-inner{width:min(100%,var(--max));margin:0 auto;padding:12px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .nav-left{display:flex;align-items:center;gap:12px;min-width:0}
+    .logo-mini{width:42px;height:42px;border-radius:14px;overflow:hidden;border:1px solid rgba(211,163,62,.18);background:#0f0f0f;flex:0 0 auto}
+    .logo-mini img{width:100%;height:100%;object-fit:cover}
+    .nav-brand{min-width:0}
+    .nav-brand .mini{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-soft);font-weight:800}
+    .nav-brand strong{display:block;font-size:.96rem;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .nav-links{display:none;gap:14px;color:#ddd;font-size:.88rem}
+    .ig-btn,.btn,.btn-secondary{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 18px;border-radius:999px;font-weight:800;letter-spacing:.02em}
+    .ig-btn,.btn{background:linear-gradient(180deg,var(--red),var(--red-dark));color:white;border:1px solid rgba(255,255,255,.08);box-shadow:0 12px 24px rgba(100,18,33,.35)}
+    .btn-secondary{background:transparent;color:var(--gold-soft);border:1px solid rgba(211,163,62,.25)}
+    .hero{padding:22px 0 14px}
+    .hero-card{overflow:hidden;border-radius:32px;background:linear-gradient(180deg,#131313,#0c0c0c);border:1px solid rgba(255,255,255,.06);box-shadow:var(--shadow)}
+    .hero-media{position:relative}
+    .hero-media img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center top}
+    .hero-media:after{content:"";position:absolute;inset:auto 0 0 0;height:50%;background:linear-gradient(180deg,transparent,rgba(5,5,5,.97))}
+    .hero-tag{position:absolute;left:16px;top:16px;z-index:2;padding:8px 12px;border-radius:999px;background:rgba(0,0,0,.55);border:1px solid rgba(211,163,62,.22);color:var(--gold-soft);font-size:.74rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+    .hero-copy{padding:0 18px 22px;position:relative;margin-top:-76px;z-index:2}
+    .eyebrow{color:var(--gold-soft);font-size:.76rem;letter-spacing:.2em;text-transform:uppercase;font-weight:800}
+    h1,h2,p{margin:0}
+    h1{font-size:clamp(2.7rem,11vw,5.1rem);line-height:.92;letter-spacing:.02em;text-transform:uppercase;font-weight:1000}
+    .subline{margin-top:10px;font-size:1.06rem;color:#eadfcc;font-weight:700}
+    .kicker{margin-top:8px;color:#d8c6af;font-size:.96rem}
     .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
-    .section{padding:14px 0}
-    .section-head{display:flex;align-items:center;gap:10px;margin-bottom:14px}
-    .section-kicker{width:10px;height:10px;border-radius:999px;background:var(--gold)}
-    h2{font-size:1.25rem;font-weight:900;letter-spacing:.06em;text-transform:uppercase}
-    .card{padding:18px}
-    .lead{font-size:1.08rem;color:#f0e7d8;font-weight:700}
-    .muted{color:var(--muted)}
-    .grid{display:grid;gap:14px}
-    .grid.two{grid-template-columns:1fr}
-    .pill-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
-    .pill{padding:8px 12px;border-radius:999px;background:rgba(111,15,34,.22);border:1px solid rgba(210,160,59,.16);font-size:.9rem;color:#f2e6d6;font-weight:700}
-    .media-frame{overflow:hidden;border-radius:18px;border:1px solid rgba(210,160,59,.14);background:#0b0b0b}
-    .media-frame img{width:100%;height:auto}
-    .pedigree-box{display:grid;gap:12px}
-    .line{height:1px;background:linear-gradient(90deg, transparent, rgba(210,160,59,.35), transparent);margin:14px 0}
-    ul.clean{list-style:none;padding:0;margin:0;display:grid;gap:8px}
-    ul.clean li{color:#efe3d1}
-    .label{display:block;color:var(--gold-soft);font-size:.78rem;font-weight:900;letter-spacing:.14em;text-transform:uppercase;margin-bottom:5px}
-    .production-card{
-      position:relative;overflow:hidden;
-      background:
-       radial-gradient(circle at right top, rgba(210,160,59,.18), transparent 38%),
-       linear-gradient(180deg, rgba(111,15,34,.32), rgba(15,15,15,.98));
-    }
-    .production-art{margin-top:14px}
-    .gallery-stack{display:grid;gap:14px}
-    .footer-cta{padding:6px 0 40px}
-    .footer-panel{padding:22px;text-align:center}
-    .small{font-size:.92rem}
-    .note{margin-top:10px;color:#bda98d;font-size:.88rem}
-    @media (min-width:640px){
-      .wrap{padding:0 20px 44px}
-      .topbar-inner{padding:14px 20px}
-      .grid.two{grid-template-columns:1fr 1fr}
-      .gallery-stack{grid-template-columns:1fr 1fr}
-    }
+    .strip{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:18px}
+    .strip-card{padding:14px;border-radius:18px;background:linear-gradient(180deg,rgba(255,255,255,.03),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.06)}
+    .strip-label{display:block;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-soft);font-weight:800;margin-bottom:5px}
+    .section{padding:16px 0}
+    .section-num{font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-soft);font-weight:800}
+    h2{font-size:1.85rem;line-height:.96;text-transform:uppercase;font-weight:1000;margin-top:6px}
+    .section-sub{color:var(--muted);margin-top:7px;font-size:.98rem;max-width:56ch}
+    .panel{background:linear-gradient(180deg,#121212,#0d0d0d);border:1px solid rgba(255,255,255,.06);border-radius:28px;box-shadow:var(--shadow)}
+    .about-grid,.ped-grid{display:grid;gap:14px}
+    .about-text,.ped-copy,.cta{padding:18px}
+    .about-media,.ped-media,.gallery-card{overflow:hidden;border-radius:24px}
+    .about-media img,.ped-media img,.gallery-card img{width:100%;height:100%;object-fit:cover}
+    .stat-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}
+    .stat{padding:12px 13px;border:1px solid rgba(211,163,62,.18);border-radius:18px;background:rgba(143,30,47,.08)}
+    .stat strong{display:block;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-soft);margin-bottom:4px}
+    .list{display:grid;gap:8px;margin-top:14px;color:#f0e4d3}
+    .gallery-grid{display:grid;gap:14px}
+    .gallery-caption{padding:14px 14px 0;color:#dbc9b1;font-size:.9rem;letter-spacing:.06em;text-transform:uppercase;font-weight:800}
+    .footer-mini{margin-top:18px;text-align:center;color:#bba88e;font-size:.84rem;letter-spacing:.1em;text-transform:uppercase}
+    @media (min-width:720px){.nav-links{display:flex}.shell{padding:0 20px 48px}.nav-inner{padding:14px 20px}.hero-media img{aspect-ratio:16/13}.about-grid{grid-template-columns:1.05fr .95fr;align-items:stretch}.ped-grid{grid-template-columns:.95fr 1.05fr;align-items:stretch}.gallery-grid{grid-template-columns:1fr 1fr}.strip{grid-template-columns:repeat(4,minmax(0,1fr))}}
   </style>
 </head>
 <body>
-  <div class="topbar">
-    <div class="topbar-inner">
-      <a class="brand" href="#top" aria-label="Go to top">
-        <span class="brand-crown">👑</span>
-        <span>KING</span>
-      </a>
-      <a class="insta-btn" href="https://www.instagram.com/supremeserranobullycampllc_ceo/" target="_blank" rel="noopener noreferrer">Instagram DM</a>
+  <div class="nav">
+    <div class="nav-inner">
+      <div class="nav-left">
+        <div class="logo-mini"><img src="assets/king-art.webp" alt="KING logo" /></div>
+        <div class="nav-brand">
+          <span class="mini">Supreme Serrano Bully Camp LLC</span>
+          <strong>KING</strong>
+        </div>
+      </div>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#pedigree">Pedigree</a>
+        <a href="#gallery">Gallery</a>
+      </div>
+      <a class="ig-btn" href="https://www.instagram.com/supremeserranobullycampllc_ceo/" target="_blank" rel="noopener">Instagram ↗</a>
     </div>
   </div>
 
-  <main class="wrap" id="top">
+  <main class="shell">
     <section class="hero">
-      <div class="panel">
-        <div class="hero-visual media-frame" style="border:none;border-radius:0;">
-          <span class="hero-badge">Exotic Bully Stud</span>
-          <img src="assets/king-hero.webp" alt="KING Exotic Bully hero photo" />
+      <div class="hero-card">
+        <div class="hero-media">
+          <div class="hero-tag">Exotic Bully • Stud</div>
+          <img src="assets/king-hero.webp" alt="KING hero photo" />
         </div>
         <div class="hero-copy">
-          <div class="eyebrow">Supreme Serrano Bully Camp LLC</div>
-          <h1>KING 👑</h1>
-          <p class="hero-sub">805 California • Los Angeles, CA</p>
-          <div class="hero-meta">
-            <p><strong>Male • Exotic Bully</strong></p>
-            <p>Lilac Tricolor • compact, wide, heavy bone, low to the ground, big wrinkled head.</p>
-          </div>
+          <div class="eyebrow">805 California • Los Angeles, CA</div>
+          <h1>KING</h1>
+          <p class="subline">The One And Only World Famous King.</p>
+          <p class="kicker">Lilac Tricolor • compact • wide • heavy bone • low to the ground • proven stud</p>
           <div class="hero-actions">
-            <a class="cta-btn" href="https://www.instagram.com/supremeserranobullycampllc_ceo/" target="_blank" rel="noopener noreferrer">DM On Instagram</a>
-            <a class="outline-btn" href="#pedigree">View Pedigree</a>
+            <a class="btn" href="https://www.instagram.com/supremeserranobullycampllc_ceo/" target="_blank" rel="noopener">DM On Instagram</a>
+            <a class="btn-secondary" href="#pedigree">View Pedigree</a>
+          </div>
+          <div class="strip">
+            <div class="strip-card"><span class="strip-label">Owner</span>Juan Serrano</div>
+            <div class="strip-card"><span class="strip-label">Breed</span>Exotic Bully</div>
+            <div class="strip-card"><span class="strip-label">Color</span>Lilac Tricolor</div>
+            <div class="strip-card"><span class="strip-label">Kennel</span>Supreme Serrano</div>
           </div>
         </div>
       </div>
     </section>
 
     <section class="section" id="about">
-      <div class="section-head"><span class="section-kicker"></span><h2>About King</h2></div>
-      <div class="panel card">
-        <p class="lead">The One And Only World Famous King.</p>
-        <p class="muted" style="margin-top:10px;">Exotic Bully, compact, wide, heavy bone, proven stud.</p>
-        <div class="pill-row">
-          <span class="pill">Owner: Juan Serrano</span>
-          <span class="pill">Supreme Serrano Bully Camp LLC</span>
-          <span class="pill">Worldwide Known</span>
+      <div class="section-num">01 / The Dog</div>
+      <h2>Built like a king.</h2>
+      <p class="section-sub">A compact, low-to-the-ground Exotic Bully with width, bone, and a heavy wrinkled head that gives him a standout presence.</p>
+      <div class="panel about-grid" style="margin-top:14px;">
+        <div class="about-text">
+          <p style="font-size:1.08rem;color:#efe2d0;font-weight:700;">KING represents the style and presence behind Supreme Serrano Bully Camp LLC.</p>
+          <p style="margin-top:12px;color:var(--muted);">This page is focused on KING only — his look, his bloodline, and the direct path to inquiries through Instagram.</p>
+          <div class="stat-row">
+            <div class="stat"><strong>Base</strong>805 California</div>
+            <div class="stat"><strong>Known For</strong>Big presence</div>
+            <div class="stat"><strong>Style</strong>Compact & wide</div>
+            <div class="stat"><strong>Status</strong>Proven stud</div>
+          </div>
         </div>
-        <div class="production-art media-frame" style="margin-top:16px;">
-          <img src="assets/king-art.webp" alt="Illustrated KING graphic" />
-        </div>
+        <div class="about-media"><img src="assets/king-front.webp" alt="KING front photo" /></div>
       </div>
     </section>
 
     <section class="section" id="pedigree">
-      <div class="section-head"><span class="section-kicker"></span><h2>Pedigree</h2></div>
-      <div class="panel card pedigree-box">
-        <div>
-          <span class="label">Sire</span>
-          <p>GLB X NBC CROWN</p>
+      <div class="section-num">02 / Bloodline</div>
+      <h2>Built on pedigree.</h2>
+      <p class="section-sub">The supplied lineage for KING places him on a strong, recognizable foundation.</p>
+      <div class="panel ped-grid" style="margin-top:14px;">
+        <div class="ped-copy">
+          <div class="stat" style="margin-bottom:12px;"><strong>Sire</strong>GLB X NBC CROWN</div>
+          <div class="stat"><strong>Dam</strong>GLB CHARMS</div>
+          <div class="list">
+            <div><strong style="color:var(--gold-soft);text-transform:uppercase;letter-spacing:.14em;font-size:.74rem;display:block;margin:10px 0 2px;">2nd Generation</strong></div>
+            <div>MLB'S PIMPY</div><div>QUEEN COBRA</div><div>GLB TALIBAN</div><div>TDE ROYALTY</div>
+          </div>
+          <div class="hero-actions" style="margin-top:18px;"><a class="btn-secondary" href="assets/king-pedigree.webp" target="_blank" rel="noopener">Open pedigree image</a></div>
         </div>
-        <div>
-          <span class="label">Dam</span>
-          <p>GLB CHARMS</p>
-        </div>
-        <div class="line"></div>
-        <div>
-          <span class="label">2nd Generation</span>
-          <ul class="clean">
-            <li>MLB'S PIMPY</li>
-            <li>QUEEN COBRA</li>
-            <li>GLB TALIBAN</li>
-            <li>TDE ROYALTY</li>
-          </ul>
-        </div>
-        <div class="media-frame" style="margin-top:6px;">
-          <img src="assets/king-pedigree.webp" alt="KING pedigree chart" />
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="productions">
-      <div class="section-head"><span class="section-kicker"></span><h2>Productions</h2></div>
-      <div class="panel card production-card">
-        <p class="lead">Crown Sons</p>
-        <p class="muted" style="margin-top:8px;">Proven Producer.</p>
-        <p style="margin-top:12px;">KING is presented as a proven stud with production highlights tied to his pedigree and presence.</p>
-        <div class="pill-row">
-          <span class="pill">Proven Stud</span>
-          <span class="pill">Crown Sons</span>
-          <span class="pill">Exotic Bully</span>
-        </div>
-        <p class="note">Production photo was not embedded separately here because the Instagram source could not be opened from this workspace, and no extra local production image was provided.</p>
+        <div class="ped-media"><img src="assets/king-pedigree.webp" alt="KING pedigree chart" /></div>
       </div>
     </section>
 
     <section class="section" id="gallery">
-      <div class="section-head"><span class="section-kicker"></span><h2>Gallery</h2></div>
-      <div class="gallery-stack">
-        <div class="panel card" style="padding:12px;">
-          <div class="media-frame">
-            <img src="assets/king-side.webp" alt="KING side profile photo" />
-          </div>
-        </div>
-        <div class="panel card" style="padding:12px;">
-          <div class="media-frame">
-            <img src="assets/king-front.webp" alt="KING front stance photo" />
-          </div>
-        </div>
+      <div class="section-num">03 / In The Frame</div>
+      <h2>King gallery.</h2>
+      <p class="section-sub">Two more looks at KING — same structure, same presence.</p>
+      <div class="gallery-grid" style="margin-top:14px;">
+        <div class="panel" style="padding:12px 12px 16px;"><div class="gallery-card"><img src="assets/king-side.webp" alt="KING side profile" /></div><div class="gallery-caption">Side profile</div></div>
+        <div class="panel" style="padding:12px 12px 16px;"><div class="gallery-card"><img src="assets/king-front.webp" alt="KING front angle" /></div><div class="gallery-caption">Front stance</div></div>
       </div>
     </section>
 
-    <section class="footer-cta" id="contact">
-      <div class="section-head"><span class="section-kicker"></span><h2>Contact</h2></div>
-      <div class="panel footer-panel">
-        <p class="lead">Ready to inquire about KING?</p>
-        <p class="muted" style="margin-top:8px;">805 California — Worldwide Known</p>
-        <div class="hero-actions" style="justify-content:center;margin-top:18px;">
-          <a class="cta-btn" href="https://www.instagram.com/supremeserranobullycampllc_ceo/" target="_blank" rel="noopener noreferrer">DM @supremeserranobullycampllc_ceo</a>
-        </div>
-        <p class="small note">No phone number, prices, or additional dogs were added.</p>
+    <section class="section" id="contact">
+      <div class="section-num">04 / Contact</div>
+      <h2>Worldwide known.</h2>
+      <p class="section-sub">For inquiries about KING, message Supreme Serrano Bully Camp LLC directly on Instagram.</p>
+      <div class="panel cta" style="margin-top:14px; text-align:center;">
+        <p style="font-size:1.16rem;font-weight:800;color:#efe1cb;">Supreme Serrano Bully Camp LLC</p>
+        <p style="margin-top:8px;color:var(--muted);">805 California • Worldwide Known</p>
+        <div class="hero-actions" style="justify-content:center;"><a class="btn" href="https://www.instagram.com/supremeserranobullycampllc_ceo/" target="_blank" rel="noopener">DM @supremeserranobullycampllc_ceo</a></div>
+        <div class="footer-mini">KING • Supreme Serrano Bully Camp LLC</div>
       </div>
     </section>
   </main>
